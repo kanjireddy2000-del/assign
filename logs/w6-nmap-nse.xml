@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Thu Dec 10 09:35:42 2026 as: nmap -sV -&#45;script=default -Pn -p 22,443 -oA logs/w6-nmap-nse 127.0.0.1 -->
+<nmaprun scanner="nmap" args="nmap -sV -&#45;script=default -Pn -p 22,443 -oA logs/w6-nmap-nse 127.0.0.1" start="1796895342" startstr="Thu Dec 10 09:35:42 2026" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="2" services="22,443"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796895342" endtime="1796895355"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="PTR"/>
+</hostnames>
+<ports><port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="9.6p1 Ubuntu 3ubuntu13.19" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:9.6p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service><script id="ssh-hostkey" output="&#xa;  256 91:f5:be:1f:f0:4b:28:73:05:f2:85:72:b7:2e:67:67 (ECDSA)&#xa;  256 82:a4:ae:37:ea:72:02:58:6d:1e:8c:bd:3e:7e:ad:43 (ED25519)"><table>
+<elem key="key">AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBK1LWoH1iOsJaxtwamZ8zmDWEcR57TON8Z6oYqN52fX8TzjFOMDgWTOjYMbWcd06yOrSjikOquBk195RadgCyiA=</elem>
+<elem key="type">ecdsa-sha2-nistp256</elem>
+<elem key="bits">256</elem>
+<elem key="fingerprint">91f5be1ff04b287305f28572b72e6767</elem>
+</table>
+<table>
+<elem key="key">AAAAC3NzaC1lZDI1NTE5AAAAII5oZkI40ymj3dogjTQwsd8K3r2QWP+ZNXh+0GH+04Ch</elem>
+<elem key="type">ssh-ed25519</elem>
+<elem key="bits">256</elem>
+<elem key="fingerprint">82a4ae37ea7202586d1e8cbd3e7ead43</elem>
+</table>
+</script></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache httpd" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:apache:http_server</cpe></service><script id="tls-alpn" output="&#xa;  http/1.1"><elem>http/1.1</elem>
+</script><script id="http-server-header" output="Apache"><elem>Apache</elem>
+</script><script id="http-title" output="Apache2 Ubuntu Default Page: It works"><elem key="title">Apache2 Ubuntu Default Page: It works</elem>
+</script><script id="ssl-cert" output="Subject: commonName=ops-01/organizationName=UoR/stateOrProvinceName=London/countryName=GB&#xa;Not valid before: 2026-12-10T09:34:04&#xa;Not valid after:  2027-12-10T09:34:04"><table key="subject">
+<elem key="commonName">ops-01</elem>
+<elem key="countryName">GB</elem>
+<elem key="localityName">London</elem>
+<elem key="organizationName">UoR</elem>
+<elem key="organizationalUnitName">CMP-L035</elem>
+<elem key="stateOrProvinceName">London</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">ops-01</elem>
+<elem key="countryName">GB</elem>
+<elem key="localityName">London</elem>
+<elem key="organizationName">UoR</elem>
+<elem key="organizationalUnitName">CMP-L035</elem>
+<elem key="stateOrProvinceName">London</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">B2CA9A11A89D740BBC2FB9DABBD6DB3EFBD1021B93032702112CEAA5639E3FA206E4C722DEB6F4B777D8D8819DF88784EA979FED9E9F0DAC2787C45C6B3C5DA78822C79C9733BA5A71F521B717DF96143EFC1C98F2A9F0DB26153E19F9DDC0CBAB20AFAC37B71A187AE4B27C98A2A7236D6B9A3DCE4DBB7DEE6A3B5339A9E8AFF37EBB86B3B3DFDED8F05E29D7D71D1363FA8E8E449F00F708E4CA4604EAB2B5E985BB239AE0CCF9DFD55F7DBB6EE44AB6E2F20AB70D862495D6B052AB32424980675034907DB70C2C1E93BD834EB1E667A68E1CA6F1EED9BF7060C58285FE3B54C16AF0DA22A1EBD00CB7F42CAE74E4956AB53AECC2A25AE6FB6BC3B60B83A3</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">9C:B9:43:91:E9:B3:FA:8E:35:C2:04:7C:BE:93:8E:55:E5:D8:F4:85</elem>
+</table>
+<table>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+<elem key="value">9C:B9:43:91:E9:B3:FA:8E:35:C2:04:7C:BE:93:8E:55:E5:D8:F4:85</elem>
+</table>
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:TRUE</elem>
+<elem key="critical">true</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-12-10T09:34:04</elem>
+<elem key="notAfter">2027-12-10T09:34:04</elem>
+</table>
+<elem key="md5">129f5711aae93b94e4841ef6406b103c</elem>
+<elem key="sha1">62c9b387e6cdf19cbf57341de7c5a00bb6c1071b</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIIDozCCAougAwIBAgIUfzrN60Wvea585MNy2as+rAYBBzYwDQYJKoZIhvcNAQEL&#xa;BQAwYTELMAkGA1UEBhMCR0IxDzANBgNVBAgMBkxvbmRvbjEPMA0GA1UEBwwGTG9u&#xa;ZG9uMQwwCgYDVQQKDANVb1IxETAPBgNVBAsMCENNUC1MMDM1MQ8wDQYDVQQDDAZv&#xa;cHMtMDEwHhcNMjYxMjEwMDkzNDA0WhcNMjcxMjEwMDkzNDA0WjBhMQswCQYDVQQG&#xa;EwJHQjEPMA0GA1UECAwGTG9uZG9uMQ8wDQYDVQQHDAZMb25kb24xDDAKBgNVBAoM&#xa;A1VvUjERMA8GA1UECwwIQ01QLUwwMzUxDzANBgNVBAMMBm9wcy0wMTCCASIwDQYJ&#xa;KoZIhvcNAQEBBQADggEPADCCAQoCggEBALLKmhGonXQLvC+52rvW2z770QIbkwMn&#xa;AhEs6qVjnj+iBuTHIt629Ld32NiBnfiHhOqXn+2enw2sJ4fEXGs8XaeIIseclzO6&#xa;WnH1IbcX35YUPvwcmPKp8NsmFT4Z+d3Ay6sgr6w3txoYeuSyfJiipyNta5o9zk27&#xa;fe5qO1M5qeiv8367hrOz397Y8F4p19cdE2P6jo5EnwD3COTKRgTqsrXphbsjmuDM&#xa;+d/VX327buRKtuLyCrcNhiSV1rBSqzJCSYBnUDSQfbcMLB6TvYNOseZnpo4cpvHu&#xa;2b9wYMWChf47VMFq8NoioevQDLf0LK505JVqtTrswqJa5vtrw7YLg6MCAwEAAaNT&#xa;MFEwHQYDVR0OBBYEFJy5Q5Hps/qONcIEfL6TjlXl2PSFMB8GA1UdIwQYMBaAFJy5&#xa;Q5Hps/qONcIEfL6TjlXl2PSFMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQEL&#xa;BQADggEBAKo6e8gpdhk09TA8YuriL7IP9chM+k1bQOj9RVSqA4mu1zM5oH1YyFma&#xa;iniAiau8d8sn+xoW3OZeu7PnLKIl25SkcriUvnjnu0djpWSRw2egcih3i9odjdAc&#xa;1B6mIn+IpMhYef8LvxgTyAppkUjmsOOzm2J8253P/rBcpAxyj/gv387hRDtFW164&#xa;jUbX+q4RA/xKOjg/FpcsbmX/qH+bhKVfVPt9eFb02YFP8pxcdObkxbR316eVgrH3&#xa;5dkImNU14PCFX3aGwmhG8v27J70JSnO2uOeclwovRacNjIcQrFVelVz5BilIGnzb&#xa;qB3C7FvPqL+lYftEYcRR5z8JVCIF1gw=&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="ssl-date" output="TLS randomness does not represent time"></script></port>
+</ports>
+<times srtt="14" rttvar="3753" to="100000"/>
+</host>
+<runstats><finished time="1796895355" timestr="Thu Dec 10 09:35:55 2026" summary="Nmap done at Thu Dec 10 09:35:55 2026; 1 IP address (1 host up) scanned in 13.44 seconds" elapsed="13.44" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

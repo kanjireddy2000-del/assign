@@ -1,0 +1,12 @@
+Hostname      : ops-01
+User          : newadmin
+OS            : Ubuntu 24.04.3 LTS (Noble Numbat)
+Kernel        : Linux 6.8.0-142-generic
+Architecture  : arm64
+Machine ID    : 0c216c539a634163b18c897bb1d759d9
+Boot ID       : 3aacd27fb44a4dc6a451d05fb854c4ac
+enp0s8 MAC    : 08:00:27:34:c9:95
+enp0s9 MAC    : 08:00:27:e7:d3:bc
+enp0s10 MAC   : 08:00:27:91:cb:29 (DOWN)
+SSH host key  : SHA256:HepZJs856soi5wpFjFjoT0hBwyHM7yNcxxE6BgU2LXk (ED25519, root@ops-01)
+Captured      : 2026-12-10

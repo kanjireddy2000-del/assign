@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Thu Dec 10 09:35:41 2026 as: nmap -O -Pn -oA logs/w6-nmap-os 192.168.0.22
+Host: 192.168.0.22 (ops-01.lan)	Status: Up
+Host: 192.168.0.22 (ops-01.lan)	Ports: 22/open/tcp//ssh///, 80/open/tcp//http///, 443/open/tcp//https///, 8080/open/tcp//http-proxy///	Ignored State: closed (996)	OS: Linux 2.6.32	Seq Index: 262	IP ID Seq: All zeros
+# Nmap done at Thu Dec 10 09:35:42 2026 -- 1 IP address (1 host up) scanned in 1.31 seconds

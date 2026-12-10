@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Thu Dec 10 09:35:42 2026 as: nmap -sV --script=default -Pn -p 22,443 -oA logs/w6-nmap-nse 127.0.0.1
+Host: 127.0.0.1 (localhost)	Status: Up
+Host: 127.0.0.1 (localhost)	Ports: 22/open/tcp//ssh//OpenSSH 9.6p1 Ubuntu 3ubuntu13.19 (Ubuntu Linux; protocol 2.0)/, 443/open/tcp//ssl|http//Apache httpd/
+# Nmap done at Thu Dec 10 09:35:55 2026 -- 1 IP address (1 host up) scanned in 13.44 seconds

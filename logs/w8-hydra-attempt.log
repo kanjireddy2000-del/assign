@@ -1,0 +1,6 @@
+Hydra v9.5 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).
+
+Hydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-12-10 09:37:51
+[DATA] max 1 task per 1 server, overall 1 task, 8 login tries (l:1/p:8), ~8 tries per task
+[DATA] attacking ssh://127.0.0.1:22/
+[ERROR] target ssh://127.0.0.1:22/ does not support password authentication (method reply 4).

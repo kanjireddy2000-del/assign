@@ -1,0 +1,22 @@
+# Nmap 7.94SVN scan initiated Thu Dec 10 09:35:42 2026 as: nmap -sV --script=default -Pn -p 22,443 -oA logs/w6-nmap-nse 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000014s latency).
+
+PORT    STATE SERVICE  VERSION
+22/tcp  open  ssh      OpenSSH 9.6p1 Ubuntu 3ubuntu13.19 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 91:f5:be:1f:f0:4b:28:73:05:f2:85:72:b7:2e:67:67 (ECDSA)
+|_  256 82:a4:ae:37:ea:72:02:58:6d:1e:8c:bd:3e:7e:ad:43 (ED25519)
+443/tcp open  ssl/http Apache httpd
+| tls-alpn: 
+|_  http/1.1
+|_http-server-header: Apache
+|_http-title: Apache2 Ubuntu Default Page: It works
+| ssl-cert: Subject: commonName=ops-01/organizationName=UoR/stateOrProvinceName=London/countryName=GB
+| Not valid before: 2026-12-10T09:34:04
+|_Not valid after:  2027-12-10T09:34:04
+|_ssl-date: TLS randomness does not represent time
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 10 09:35:55 2026 -- 1 IP address (1 host up) scanned in 13.44 seconds

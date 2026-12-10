@@ -1,0 +1,17 @@
+# Private keys - must not be committed
+*.key
+*.pem
+id_rsa
+id_ed25519
+id_ecdsa
+ops01_newadmin
+ops01_newadmin.pub
+.ssh/
+# Environment secrets
+.env
+*.env
+# Transient
+*.tmp
+*.swp
+*~
+__pycache__/

@@ -1,0 +1,1 @@
+ii  hydra                                 9.5-1build3                             arm64        very fast network logon cracker

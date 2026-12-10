@@ -1,0 +1,4 @@
+subject=C = GB, ST = London, L = London, O = UoR, OU = CMP-L035, CN = ops-01
+issuer=C = GB, ST = London, L = London, O = UoR, OU = CMP-L035, CN = ops-01
+notBefore=Dec 10 09:34:04 2026 GMT
+notAfter=Dec 10 09:34:04 2027 GMT

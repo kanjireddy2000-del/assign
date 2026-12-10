@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Thu Dec 10 09:35:28 2026 as: nmap -sV -Pn -p 22,80,443 -oA logs/w6-nmap-version 127.0.0.1 -->
+<nmaprun scanner="nmap" args="nmap -sV -Pn -p 22,80,443 -oA logs/w6-nmap-version 127.0.0.1" start="1796895328" startstr="Thu Dec 10 09:35:28 2026" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="3" services="22,80,443"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1796895328" endtime="1796895340"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="PTR"/>
+</hostnames>
+<ports><port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="9.6p1 Ubuntu 3ubuntu13.19" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:9.6p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache httpd" method="probed" conf="10"><cpe>cpe:/a:apache:http_server</cpe></service></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache httpd" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:apache:http_server</cpe></service></port>
+</ports>
+<times srtt="22" rttvar="2821" to="100000"/>
+</host>
+<runstats><finished time="1796895340" timestr="Thu Dec 10 09:35:40 2026" summary="Nmap done at Thu Dec 10 09:35:40 2026; 1 IP address (1 host up) scanned in 12.24 seconds" elapsed="12.24" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Date: Thu, 10 Dec 2026 09:34:04 GMT
+Server: Apache
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Last-Modified: Thu, 10 Dec 2026 07:58:38 GMT
+ETag: "29af-66242f173cd77"
+Accept-Ranges: bytes
+Content-Length: 10671
+Vary: Accept-Encoding
+Content-Type: text/html
+

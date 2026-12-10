@@ -1,0 +1,14 @@
+Protocol Comparison — Telnet vs SSH on ops-01
+=============================================
+Capture: telnet-plain.pcap    (port 23, labdemo user, 2026-12-10)
+Capture: ssh-encrypted.pcap   (port 22, newadmin user with ed25519, 2026-12-10)
+
+Attribute              | Telnet (port 23)                | SSH (port 22)
+-----------------------|---------------------------------|---------------------------------
+Credential exposure    | Cleartext in TCP payload        | Encrypted (no cleartext)
+Protocol               | Unencrypted TCP data            | SSHv2 binary packet protocol
+Authentication method  | Plain username + password       | Ed25519 public key
+Session confidentiality| None                            | AES-GCM / ChaCha20-Poly1305
+NIST CSF reference     | PR.DS-02 violated               | PR.DS-02 compliant
+CIS Control reference  | 3.10 violated                   | 3.10 compliant
+ISO 27001 reference    | A.8.24 violated                 | A.8.24 compliant
